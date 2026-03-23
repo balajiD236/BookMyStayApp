@@ -2,7 +2,7 @@ public class BookMyStayApp {
 
     public static void main(String[] args) {
 
-        System.out.println("Room Allocation Processing");
+        System.out.println("Rgoom Allocation Processin");
 
         RoomInventory inventory = new RoomInventory();
 
